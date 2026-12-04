@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "find-leads": { "schedule": "0 6 * * 1-5", "timezone": "America/Phoenix", "path": "/api/jobs/find-leads", "requestMethod": "GET" },
+    "send-emails-morning": { "schedule": "0 9 * * 1-5", "timezone": "America/Phoenix", "path": "/api/jobs/send-emails", "requestMethod": "GET" },
+    "send-emails-late-morning": { "schedule": "30 10 * * 1-5", "timezone": "America/Phoenix", "path": "/api/jobs/send-emails", "requestMethod": "GET" },
+    "check-replies": { "schedule": "*/30 7-19 * * *", "timezone": "America/Phoenix", "path": "/api/jobs/check-replies", "requestMethod": "GET" }
+  }
+}

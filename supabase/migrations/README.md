@@ -1,0 +1,2 @@
+-- Applied to Supabase project tqqpwywoxftomzesxmsb as migration init_outreach_schema.
+-- RLS is on with no policies on purpose: only the server (secret key) reads or writes these tables.
